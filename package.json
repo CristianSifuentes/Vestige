@@ -1,0 +1,11 @@
+{
+  "name": "vestige",
+  "version": "1.0.0",
+  "description": "a single scrolling gallery piece.",
+  "scripts": {
+    "start": "live-server"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
